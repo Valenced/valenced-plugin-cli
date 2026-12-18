@@ -122,6 +122,7 @@ const hermesSwcPlugin = {
 				],
 				exclude: [
 					'transform-async-to-generator',
+					'transform-destructuring',
 					'transform-exponentiation-operator',
 					'transform-logical-assignment-operators',
 					'transform-nullish-coalescing-operator',
